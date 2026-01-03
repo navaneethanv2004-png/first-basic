@@ -1,0 +1,74 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <title>Blood Donation Portal</title>
+  <link rel="stylesheet" href="navanee.css">
+  <script src="navanee.js" defer></script>
+</head>
+<body>
+
+  <header>
+    <center>
+      <h1>Blood Donation Portal</h1>
+    </center>
+    <nav>
+      <a href="#register">Register</a>
+      <a href="donar.html">Donor</a>
+      <a href="content.html">Contact</a>
+    </nav>
+  </header>
+
+  <div class="photo">
+    <section id="register">
+      <center>
+        <h2>Register as Donor</h2>
+
+        <form id="donorForm">
+          <label>Name:</label>
+          <input type="text" id="name" required><br>
+
+          <label>Age:</label>
+          <input type="number" id="age" required><br>
+
+          <label>Weight:</label>
+          <input type="number" id="weight" required><br>
+
+          <label>Blood Group:</label>
+          <select id="bloodGroup" required>
+            <option value="">Select</option>
+            <option>A+</option>
+            <option>A-</option>
+            <option>B+</option>
+            <option>B-</option>
+            <option>O+</option>
+            <option>O-</option>
+            <option>AB+</option>
+            <option>AB-</option>
+          </select><br>
+
+          <label>Phone:</label>
+          <input type="text" id="phone" required><br>
+
+          <label>Address:</label>
+          <textarea id="address" rows="3" required></textarea><br>
+
+          <button type="submit">Submit</button>
+       </form>
+      </center>
+    </section>
+  </div>
+
+  <center>
+    <section id="donors">
+      <h2>Available Donors</h2>
+      <ul id="donorList"></ul>
+    </section>
+
+    <footer id="contact">
+      <p>Contact us: 9150222822</p>
+    </footer>
+  </center>
+
+</body>
+</html>

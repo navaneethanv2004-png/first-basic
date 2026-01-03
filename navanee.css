@@ -1,0 +1,63 @@
+body {
+  font-family: Arial, sans-serif;
+  margin: 0;
+  background: #f9f9f9;
+}
+
+header {
+  background: #b30000;
+  color: white;
+  padding: 15px;
+  text-align: center;
+}
+
+nav a {
+  color: white;
+  margin: 0 10px;
+  text-decoration: none;
+}
+
+section {
+  padding: 20px;
+}
+
+form {
+  display: flex;
+  flex-direction: column;
+  max-width: 300px;
+}
+
+form input, form select, form button {
+  margin: 8px 0;
+  padding: 8px;
+}
+
+button {
+  background: #b30000;
+  color: white;
+  border: none;
+  cursor: pointer;
+}
+
+button:hover {
+  background: #800000;
+}
+
+#donorList {
+  list-style: none;
+  padding: 0;
+}
+#donorList li {
+  background: #fff;
+  margin: 5px 0;
+  padding: 10px;
+  border: 1px solid #ccc;
+}
+.photo{
+  background: url("navan.jpg") no-repeat center center;
+  background-size: cover;
+  min-height: 100vh;
+  padding: 0;
+}
+
+
